@@ -1,9 +1,12 @@
-# GitHub Pages: Repo → Settings → Pages → Source: GitHub Actions
+# GitHub Pages: ANTES del primer despliegue, en el repo:
+# Settings → Pages → Build and deployment → Source: GitHub Actions
+# (Si no, el paso configure-pages falla y el build no llega a npm run build.)
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main, master]
+  workflow_dispatch:
 
 permissions:
   contents: read
